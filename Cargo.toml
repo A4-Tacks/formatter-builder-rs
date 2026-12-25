@@ -1,7 +1,8 @@
 [package]
 name = "formatter-builder"
-version = "0.1.6"
-edition = "2024"
+version = "0.1.7"
+edition = "2021"
+rust-version = "1.84"
 
 authors = ["A4-Tacks <wdsjxhno1001@163.com>"]
 keywords = ["no_std", "formatter", "builder", "new", "make"]

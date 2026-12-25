@@ -207,7 +207,7 @@ checksum = "8591b0bcc8a98a64310a2fae1bb3e9b8564dd10e381e6e28010fde8e8e8568db"
 
 [[package]]
 name = "formatter-builder"
-version = "0.1.6"
+version = "0.1.7"
 
 [[package]]
 name = "half"
